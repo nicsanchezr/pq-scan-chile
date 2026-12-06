@@ -1,0 +1,10 @@
+# resultados y listas de cada corrida (se publican agregados, no tablas por sitio)
+salida/
+datos/dominios.txt
+datos/dominios.txt.fuente.json
+# binarios: van como assets del Release, no en git
+bin/
+*.csv
+!datos/sectores.csv
+__pycache__/
+.DS_Store
